@@ -178,7 +178,7 @@ export const siteContent = {
     tagline: "あなたの時間を大切にする、信頼できる医療を。",
     contact: {
       phone: "03-1234-5678",
-      email: "info@japans-health.jp",
+      email: "japanshealth@gmail.com",
       address: "〒100-0001 東京都千代田区千代田1-1-1",
     },
     hours: {
